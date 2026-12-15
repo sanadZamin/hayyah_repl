@@ -15,6 +15,8 @@ import TaskHistoryPage from "@/pages/task-history";
 import PricingRulesPage from "@/pages/pricing-rules";
 import Revenue from "@/pages/revenue";
 import WelcomeLanding from "@/pages/welcome";
+import PrivacyPolicyPage from "@/pages/privacy";
+import TermsOfServicePage from "@/pages/terms";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -77,6 +79,8 @@ function App() {
           <Switch>
             <Route path="/login" component={LoginRoute} />
             <Route path="/welcome" component={WelcomeLanding} />
+            <Route path="/privacy" component={PrivacyPolicyPage} />
+            <Route path="/terms" component={TermsOfServicePage} />
             <Route component={ProtectedRouter} />
           </Switch>
         </WouterRouter>

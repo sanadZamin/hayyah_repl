@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useLocation } from "wouter";
+import { Link, useLocation } from "wouter";
 import { useAuth } from "@/hooks/use-auth";
 import {
   ArrowRight,
@@ -501,12 +501,12 @@ export default function WelcomeLanding() {
           <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-8 text-xs text-slate-500 sm:flex-row">
             <p>© {new Date().getFullYear()} Hayyah. All rights reserved.</p>
             <div className="flex gap-6">
-              <button type="button" className="border-0 bg-transparent p-0 hover:text-slate-800 cursor-pointer">
+              <Link href="/terms" className="hover:text-slate-800">
                 Terms
-              </button>
-              <button type="button" className="border-0 bg-transparent p-0 hover:text-slate-800 cursor-pointer">
+              </Link>
+              <Link href="/privacy" className="hover:text-slate-800">
                 Privacy
-              </button>
+              </Link>
             </div>
           </div>
         </div>
